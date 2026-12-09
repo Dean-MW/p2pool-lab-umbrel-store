@@ -1,0 +1,28 @@
+manifestVersion: 1
+id: p2pool-lab-dashboard
+category: bitcoin
+name: P2Pool Lab
+version: "1.0.0"
+tagline: Opens your P2Pool Lab dashboard
+icon: https://raw.githubusercontent.com/Dean-MW/p2pool-lab-umbrel-store/main/p2pool-lab-dashboard/icon.svg
+description: >-
+  A shortcut to the P2Pool Lab dashboard on port 8295. It doesn't install or run
+  the lab: the lab runs on its own on this Umbrel, and removing this app leaves
+  the lab untouched.
+
+
+  Open umbrelOS at http://umbrel.local before you use it. The lab's dashboard
+  only answers to umbrel.local:8295, so the shortcut fails when umbrelOS is open
+  at an IP address.
+developer: EthnTuttle
+website: https://github.com/EthnTuttle/p2pool-lab
+dependencies: []
+repo: https://github.com/EthnTuttle/p2pool-lab
+support: https://github.com/EthnTuttle/p2pool-lab/issues
+port: 8295
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+submission: https://github.com/Dean-MW/p2pool-lab-umbrel-store

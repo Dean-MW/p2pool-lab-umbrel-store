@@ -1,0 +1,32 @@
+manifestVersion: 1
+id: p2pool-lab-p2poolv2
+category: bitcoin
+name: P2Poolv2 Testnet
+version: "0.18.0"
+tagline: P2Poolv2 on testnet5, using the P2Pool Lab's Bitcoin node
+icon: https://raw.githubusercontent.com/Dean-MW/p2pool-lab-umbrel-store/main/p2pool-lab-p2poolv2/icon.svg
+description: >-
+  Runs P2Poolv2 0.18.0 on Bitcoin testnet5. It uses the Bitcoin node inside the
+  P2Pool Lab on this Umbrel, not your mainnet node, so the P2Pool Lab must be
+  running with its relay before you install this app.
+
+
+  Point miners at this Umbrel on port 3337 with the same username as on the lab
+  (the lab's payout address followed by .office) and password x. Shares go to the
+  lab's share-owner address and payouts to the lab's payout address.
+
+
+  Grafana dashboards open from the link on the P2Poolv2 dashboard, behind your
+  Umbrel login.
+developer: P2Poolv2
+website: https://github.com/p2poolv2/p2poolv2
+dependencies: []
+repo: https://github.com/p2poolv2/p2poolv2
+support: https://github.com/p2poolv2/p2poolv2/issues
+port: 36885
+gallery: []
+path: /dashboard
+defaultUsername: ""
+defaultPassword: ""
+releaseNotes: ""
+submission: https://github.com/Dean-MW/p2pool-lab-umbrel-store
